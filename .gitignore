@@ -1,0 +1,9 @@
+temp_audio.wav
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.vscode/
+.idea/
+output.mp4
+output.gif
